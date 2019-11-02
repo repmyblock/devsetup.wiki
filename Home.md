@@ -19,7 +19,7 @@ inet **192.168.XXX.XXX**  netmask 255.255.255.0  broadcast 192.168.199.255</PRE>
 6. Rename the directory RepMyBlock to something else.<PRE>cp RepMyBlock RepMyBlock.old</PRE>
 
 7. Clone your GitReposatory
-<I>git clone https://github.com/theochino/RepMyBlock.git</I>
+<I>git clone https://github.com/devsetup/RepMyBlock.git</I>
 
 8. Go to the SetupData directory and run ./Setup.sh<PRE>cd SetupData
 ./Setup.sh</PRE>
