@@ -17,8 +17,50 @@ The instruction call for configuring the /etc/host file of your local machine. I
 127.0.0.1 dev-repmyblock.repmyblock.nyc dev-repmyblock
 127.0.0.1 dev-repmyblock-pdf.repmyblock.nyc dev-repmyblock-pdf
 127.0.0.1 dev-repmyblock-static.repmyblock.nyc dev-repmyblock-static</PRE>
-6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>$ cd SetupData
-$ ./Setup.sh</PRE>
+6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~$ cd SetupData
+usracct@dev-repmyblock:~/SetupData$ ./Setup.sh 
+Cloning into 'devsetup'...
+remote: Enumerating objects: 21, done.
+remote: Counting objects: 100% (21/21), done.
+remote: Compressing objects: 100% (19/19), done.
+remote: Total 21 (delta 1), reused 12 (delta 0), pack-reused 0
+Unpacking objects: 100% (21/21), done.
+Cloning into 'website'...
+remote: Enumerating objects: 2124, done.
+remote: Counting objects: 100% (2124/2124), done.
+remote: Compressing objects: 100% (1908/1908), done.
+remote: Total 2124 (delta 148), reused 2123 (delta 147), pack-reused 0
+Receiving objects: 100% (2124/2124), 37.27 MiB | 1.61 MiB/s, done.
+Resolving deltas: 100% (148/148), done.
+statlibs/
+statlibs/pdf/
+statlibs/pdf/Config/
+statlibs/pdf/Config/Vars.php
+statlibs/pdf/Config/GoogleAnalytics.php
+statlibs/pdf/SSLKeys/
+statlibs/pdf/Data/
+statlibs/pdf/Data/CityADEDPoly.txt
+statlibs/pdf/DBsLogins/
+statlibs/pdf/DBsLogins/DB_OutragedDems.php
+statlibs/www/
+statlibs/www/Config/
+statlibs/www/Config/Vars.php
+statlibs/www/Config/GoogleAnalytics.php
+statlibs/www/.gitignore
+statlibs/www/SSLKeys/
+statlibs/www/Data/
+statlibs/www/Data/CityADEDPoly.txt
+statlibs/www/DBsLogins/
+statlibs/www/DBsLogins/DB_OutragedDems.php
+Generating RSA private key, 1024 bit long modulus (2 primes)
+...............+++++
+.............................+++++
+e is 65537 (0x010001)
+writing RSA key
+Done
+You can manually delete /home/usracct/RepMyBlock/website_old
+rm -rf /home/usracct/RepMyBlock/website_old
+</PRE>
 
 7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock.repmyblock.nyc and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
 
