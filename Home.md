@@ -17,7 +17,7 @@ The instruction call for configuring the /etc/host file of your local machine. I
 127.0.0.1 dev-repmyblock.repmyblock.nyc dev-repmyblock
 127.0.0.1 dev-repmyblock-pdf.repmyblock.nyc dev-repmyblock-pdf
 127.0.0.1 dev-repmyblock-static.repmyblock.nyc dev-repmyblock-static</PRE>
-6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~$ cd SetupData
+6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~ $ cd SetupData
 usracct@dev-repmyblock:~/SetupData$ ./Setup.sh 
 Cloning into 'devsetup'...
 remote: Enumerating objects: 21, done.
