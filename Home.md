@@ -17,8 +17,8 @@ The instruction call for configuring the /etc/host file of your local machine. I
 127.0.0.1 dev-repmyblock.repmyblock.nyc dev-repmyblock
 127.0.0.1 dev-repmyblock-pdf.repmyblock.nyc dev-repmyblock-pdf
 127.0.0.1 dev-repmyblock-static.repmyblock.nyc dev-repmyblock-static</PRE>
-6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>cd SetupData
-./Setup.sh</PRE>
+6. Go to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>$ cd SetupData
+$ ./Setup.sh</PRE>
 
 7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock.repmyblock.nyc and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
 
