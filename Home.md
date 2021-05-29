@@ -4,6 +4,8 @@ Welcome to the RepMyBlock wiki!
 
 2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/sh/sgqaf6eu6qap0aw/AADbvEx_7fSmvBwV5giwmW50a
 
+[[ The step by step instructions for the MAC ]]
+
 3. Once you start the Virtual Machine, the username and password to login are:<PRE>
 The username is usracct
 The password is usracct</PRE>
