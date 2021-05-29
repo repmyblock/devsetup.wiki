@@ -1,6 +1,6 @@
 Welcome to the RepMyBlock wiki!
 
-1. Download the Virtual Box application: https://www.virtualbox.org/
+1. Download the Virtual Box application: https://www.virtualbox.org
 
 2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/sh/sgqaf6eu6qap0aw/AADbvEx_7fSmvBwV5giwmW50a
 
