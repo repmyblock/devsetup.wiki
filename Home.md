@@ -13,7 +13,7 @@ The password is usracct</PRE>
 4. To log into the Virtual Machine, run the command:<PRE>
 $ ssh -p 2222 usracct@localhost</PRE>
 
-5. To get the instruction, open the favorite browser to http://localhost and a webpage with further instruction should open up. <I>(If the network has been left as NAT and Port Forwarding left untouched.)</I><BR><BR>On your mac or PC, edit your /etc/host file.<BR><BR>
+5. To get the instruction, open the favorite browser to http://localhost and a webpage with further instruction should open up. <I>(If the network has been left as NAT and Port Forwarding left untouched.)</I><BR><BR>On your mac or PC, , edit your /etc/host file.<BR><BR>
 Configure the /etc/host file of your local host machine </I>(the Mac or PC)</I>.<PRE>127.0.0.1 dev-repmyblock.repmyblock.nyc dev-repmyblock
 127.0.0.1 dev-repmyblock-pdf.repmyblock.nyc dev-repmyblock-pdf
 127.0.0.1 dev-repmyblock-static.repmyblock.nyc dev-repmyblock-static</PRE>
