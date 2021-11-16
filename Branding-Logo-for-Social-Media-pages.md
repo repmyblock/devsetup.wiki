@@ -54,3 +54,12 @@ The ideal dimensions for a Reddit banner image are:
 # YouTube
 
 **Page: https://www.youtube.com/channel/UCAJC7aGMPoVbPPBD1gvGb9g**
+
+Picture:  It’s recommended to use a picture that’s at least 98 x 98 pixels and 4MB or less. Use a PNG or GIF (no animations) file. Make sure your picture follows the YouTube Community Guidelines.
+Learn more
+
+Banner image: This image will appear across the top of your channel
+For the best results on all devices, use an image that’s at least 2048 x 1152 pixels and 6MB or less
+
+Video watermark: The watermark will appear on your videos in the right-hand corner of the video player
+An image that’s 150 x 150 pixels is recommended. Use a PNG, GIF (no animations), BMP, or JPEG file that’s 1MB or less.
