@@ -1,5 +1,7 @@
 # Linked In
 
+Page: **https://www.linkedin.com/company/repmyblock**
+
 https://www.linkedin.com/help/linkedin/answer/70781/image-specifications-for-your-linkedin-pages-and-career-pages
 
 * Header: 1,128 px x 191 px
