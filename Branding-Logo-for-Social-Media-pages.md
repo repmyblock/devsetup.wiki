@@ -25,9 +25,12 @@ https://www.adobe.com/express/discover/sizes/twitter
 
 # Instagram
 
+https://www.adobe.com/express/discover/sizes/instagram
 * Social media image type	Dimensions in pixels
 * Instagram Post	        1080 x 1080 (1:1 ratio)
 * Instagram Profile Photo	360 x 360
 * Instagram Landscape Photo	1080 X 608 (1.91:1 ratio)
 * Instagram Portrait	        1080 x 1350 (4:5 ratio)
+
+
 
