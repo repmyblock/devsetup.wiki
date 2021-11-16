@@ -35,6 +35,7 @@ https://www.adobe.com/express/discover/sizes/instagram
 # Reddit 
 
 https://www.reddit.com/r/RedesignHelp/wiki/dimensions
+
 The ideal dimensions for a Reddit banner image are:
 
 *    1920×384 pixels (192px) for the Large banner size, at an aspect ratio of 5:1
