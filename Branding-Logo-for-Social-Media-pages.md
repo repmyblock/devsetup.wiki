@@ -32,5 +32,13 @@ https://www.adobe.com/express/discover/sizes/instagram
 * Instagram Landscape Photo	1080 X 608 (1.91:1 ratio)
 * Instagram Portrait	        1080 x 1350 (4:5 ratio)
 
+# Reddit 
+
+https://www.reddit.com/r/RedesignHelp/wiki/dimensions
+The ideal dimensions for a Reddit banner image are:
+
+*    1920×384 pixels (192px) for the Large banner size, at an aspect ratio of 5:1
+*    1920×256 pixels (128px)for the Medium banner, at an aspect ratio of 7.5:1
+*    1920×128 pixels (64px) for the Small banner, at an aspect ratio of 15:1
 
 
