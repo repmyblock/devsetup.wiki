@@ -24,10 +24,14 @@ https://www.facebook.com/help/125379114252045
 
 # Twitter
 
+**Page: https://twitter.com/RepMyBlock**
+
 https://www.adobe.com/express/discover/sizes/twitter
 * Header: 1500px by 500px
 
 # Instagram
+
+**Page: https://www.instagram.com/RepMyBlockNYC**
 
 https://www.adobe.com/express/discover/sizes/instagram
 * Social media image type	Dimensions in pixels
@@ -38,6 +42,7 @@ https://www.adobe.com/express/discover/sizes/instagram
 
 # Reddit 
 
+**Page: No Reddit Page**
 https://www.reddit.com/r/RedesignHelp/wiki/dimensions
 
 The ideal dimensions for a Reddit banner image are:
@@ -45,5 +50,7 @@ The ideal dimensions for a Reddit banner image are:
 *    1920×384 pixels (192px) for the Large banner size, at an aspect ratio of 5:1
 *    1920×256 pixels (128px)for the Medium banner, at an aspect ratio of 7.5:1
 *    1920×128 pixels (64px) for the Small banner, at an aspect ratio of 15:1
+
+# YouTube
 
 
