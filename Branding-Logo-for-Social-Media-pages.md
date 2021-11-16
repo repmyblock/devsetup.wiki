@@ -53,4 +53,4 @@ The ideal dimensions for a Reddit banner image are:
 
 # YouTube
 
-
+**Page: https://www.youtube.com/channel/UCAJC7aGMPoVbPPBD1gvGb9g**
