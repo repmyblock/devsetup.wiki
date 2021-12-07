@@ -1,3 +1,5 @@
+Logos are located on this Dropbox page: https://www.dropbox.com/sh/d2kzow86so9hewv/AACFr7UWAFaPlJvNo0VjKza7a?dl=0
+
 # Linked In
 
 **Page: https://www.linkedin.com/company/repmyblock**
