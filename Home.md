@@ -17,49 +17,28 @@ $ ssh -p 2222 usracct@localhost</PRE>
 127.0.0.1 dev-repmyblock-maint.repmyblock.org dev-repmyblock-maint
 </PRE>
 
-6. Go back into the Virtual Machine and CD to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~ $ cd SetupData
-usracct@dev-repmyblock:~/SetupData$ ./Setup.sh 
+6. Go back into the Virtual Machine and run the script ./RunMeFirst and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~ $ ./RunMeFirst
 Cloning into 'devsetup'...
-remote: Enumerating objects: 21, done.
-remote: Counting objects: 100% (21/21), done.
-remote: Compressing objects: 100% (19/19), done.
-remote: Total 21 (delta 1), reused 12 (delta 0), pack-reused 0
-Unpacking objects: 100% (21/21), done.
+remote: Enumerating objects: 149, done.
+remote: Counting objects: 100% (78/78), done.
+remote: Compressing objects: 100% (52/52), done.
+remote: Total 149 (delta 38), reused 59 (delta 21), pack-reused 71
+Receiving objects: 100% (149/149), 2.88 MiB | 10.44 MiB/s, done.
+Resolving deltas: 100% (53/53), done.
 Cloning into 'website'...
-remote: Enumerating objects: 2124, done.
-remote: Counting objects: 100% (2124/2124), done.
-remote: Compressing objects: 100% (1908/1908), done.
-remote: Total 2124 (delta 148), reused 2123 (delta 147), pack-reused 0
-Receiving objects: 100% (2124/2124), 37.27 MiB | 1.61 MiB/s, done.
-Resolving deltas: 100% (148/148), done.
-statlibs/
-statlibs/pdf/
-statlibs/pdf/Config/
-statlibs/pdf/Config/Vars.php
-statlibs/pdf/Config/GoogleAnalytics.php
-statlibs/pdf/SSLKeys/
-statlibs/pdf/Data/
-statlibs/pdf/Data/CityADEDPoly.txt
-statlibs/pdf/DBsLogins/
-statlibs/pdf/DBsLogins/DB_OutragedDems.php
-statlibs/www/
-statlibs/www/Config/
-statlibs/www/Config/Vars.php
-statlibs/www/Config/GoogleAnalytics.php
-statlibs/www/.gitignore
-statlibs/www/SSLKeys/
-statlibs/www/Data/
-statlibs/www/Data/CityADEDPoly.txt
-statlibs/www/DBsLogins/
-statlibs/www/DBsLogins/DB_OutragedDems.php
+remote: Enumerating objects: 8903, done.
+remote: Counting objects: 100% (29/29), done.
+remote: Compressing objects: 100% (27/27), done.
+remote: Total 8903 (delta 3), reused 9 (delta 1), pack-reused 8874
+Receiving objects: 100% (8903/8903), 56.74 MiB | 14.90 MiB/s, done.
+Resolving deltas: 100% (4060/4060), done.
+Updating files: 100% (5044/5044), done.
 Generating RSA private key, 1024 bit long modulus (2 primes)
-...............+++++
-.............................+++++
+............+++++
+..............+++++
 e is 65537 (0x010001)
 writing RSA key
 Done
-You can manually delete /home/usracct/RepMyBlock/website_old
-rm -rf /home/usracct/RepMyBlock/website_old
 </PRE>
 
 7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock.repmyblock.nyc and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
