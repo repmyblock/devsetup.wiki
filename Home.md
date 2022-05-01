@@ -2,7 +2,7 @@ Welcome to the RepMyBlock wiki!
 
 1. Download the Virtual Box application: https://www.virtualbox.org
 
-2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/sh/sgqaf6eu6qap0aw/AADbvEx_7fSmvBwV5giwmW50a<BR><BR>If you never used a Virtual Machine, please follow [[ the step by step instructions for the MAC ]] or [[ the step by step instructions for a PC ]]
+2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/s/u9mubpz2tzhdjse/RepMyBlock-2.0.ova<BR><BR>If you never used a Virtual Machine, please follow [[ the step by step instructions for the MAC ]] or [[ the step by step instructions for a PC ]]
 
 3. Once you start the Virtual Machine before, the username and password to login are:<PRE>
 The username is usracct
