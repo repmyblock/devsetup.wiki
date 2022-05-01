@@ -41,7 +41,7 @@ writing RSA key
 Done
 </PRE>
 
-7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock.repmyblock.nyc and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
+7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock-maint.repmyblock.org and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
 
 8. Setup the database.
 
