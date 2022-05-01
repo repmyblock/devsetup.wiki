@@ -2,7 +2,7 @@ Welcome to the RepMyBlock wiki!
 
 1. Download the Virtual Box application: https://www.virtualbox.org
 
-2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/s/u9mubpz2tzhdjse/RepMyBlock-2.0.ova<BR><BR>If you never used a Virtual Machine, please follow [[ the step by step instructions for the MAC ]] or [[ the step by step instructions for a PC ]]
+2. Download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/s/u9mubpz2tzhdjse/RepMyBlock-v2.0.ova<BR><BR>If you never used a Virtual Machine, please follow [[ the step by step instructions for the MAC ]] or [[ the step by step instructions for a PC ]]
 
 3. Once you start the Virtual Machine before, the username and password to login are:<PRE>
 The username is usracct
@@ -11,9 +11,11 @@ The password is usracct</PRE>
 4. To log into the Virtual Machine, run the command:<PRE>
 $ ssh -p 2222 usracct@localhost</PRE>
 
-5. To get the instruction, open the favorite browser to http://localhost and a webpage with further instruction should open up. <I>(If the network has been left as NAT and Port Forwarding left untouched.)</I><BR><BR>On your local mac or PC, edit your /etc/host file.<BR><PRE>127.0.0.1 dev-repmyblock.repmyblock.nyc dev-repmyblock
-127.0.0.1 dev-repmyblock-pdf.repmyblock.nyc dev-repmyblock-pdf
-127.0.0.1 dev-repmyblock-static.repmyblock.nyc dev-repmyblock-static</PRE>
+5. To get the instruction, open the favorite browser to http://localhost and a webpage with further instruction should open up. <I>(If the network has been left as NAT and Port Forwarding left untouched.)</I><BR><BR>On your local mac or PC, edit your /etc/host file.<BR><PRE>127.0.0.1 dev-repmyblock.repmyblock.org dev-repmyblock
+127.0.0.1 dev-repmyblock-pdf.repmyblock.org dev-repmyblock-pdf
+127.0.0.1 dev-repmyblock-static.repmyblock.org dev-repmyblock-static
+127.0.0.1 dev-repmyblock-maint.repmyblock.org dev-repmyblock-maint
+</PRE>
 
 6. Go back into the Virtual Machine and CD to the SetupData directory and run ./Setup.sh and it should go get the files from GitHub.<PRE>usracct@dev-repmyblock:~ $ cd SetupData
 usracct@dev-repmyblock:~/SetupData$ ./Setup.sh 
