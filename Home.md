@@ -43,7 +43,9 @@ Done
 
 7. If you setup your Host as per the networking instructions, go to https://dev-repmyblock-maint.repmyblock.org and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
 
-8. Setup the database.
+8. Send an email to <B>info@repmyblock.org</B> to let us know you got it working.
+
+9. Setup the database.
 
 ### Logs
 The database error log is located at **/tmp/DBError_&lt;IPADDRESS&gt;.txt**<BR>
