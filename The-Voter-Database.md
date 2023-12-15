@@ -2,6 +2,9 @@ Information per state: https://www.ncsl.org/elections-and-campaigns/access-to-an
 
 # Voter Database.
 
+## California
+https://www.sos.ca.gov/elections/voter-registration/voter-registration-information-file-request
+
 ## New York
 https://www.elections.ny.gov/FoilRequests.html
 
