@@ -9,6 +9,8 @@ https://www.sos.ca.gov/elections/voter-registration/voter-registration-informati
 ## New Jersey
 https://www.elec.nj.gov/
 https://www.nj.gov/state/elections/vote.shtml
+https://www-njlib.nj.gov/NJ_OPRA/department.jsp
+* Select State -> Division of Elections
 
 ## New York
 https://www.elections.ny.gov/FoilRequests.html
