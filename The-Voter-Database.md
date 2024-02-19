@@ -6,6 +6,9 @@ Information per state: https://www.ncsl.org/elections-and-campaigns/access-to-an
 https://www.sos.ca.gov/elections/voter-registration/voter-registration-information-file-request
 * $ 100
 
+## New Jersey
+https://www.elec.nj.gov/
+
 ## New York
 https://www.elections.ny.gov/FoilRequests.html
 * Free
