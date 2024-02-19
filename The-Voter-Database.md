@@ -7,9 +7,9 @@ https://www.sos.ca.gov/elections/voter-registration/voter-registration-informati
 * $ 100
 
 ## New Jersey
-https://www.elec.nj.gov/
-https://www.nj.gov/state/elections/vote.shtml
-https://www-njlib.nj.gov/NJ_OPRA/department.jsp
+https://www.elec.nj.gov/<BR>
+https://www.nj.gov/state/elections/vote.shtml<BR>
+https://www-njlib.nj.gov/NJ_OPRA/department.jsp<BR>
 * Select State -> Division of Elections
 
 ## New York
