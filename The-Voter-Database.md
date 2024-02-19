@@ -8,6 +8,7 @@ https://www.sos.ca.gov/elections/voter-registration/voter-registration-informati
 
 ## New Jersey
 https://www.elec.nj.gov/
+https://www.nj.gov/state/elections/vote.shtml
 
 ## New York
 https://www.elections.ny.gov/FoilRequests.html
