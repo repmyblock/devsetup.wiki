@@ -2,6 +2,9 @@ Information per state: https://www.ncsl.org/elections-and-campaigns/access-to-an
 
 # Voter Database.
 
+## Arkansas
+https://www.sos.arkansas.gov/elections/research
+
 ## California
 https://www.sos.ca.gov/elections/voter-registration/voter-registration-information-file-request
 * $ 100
