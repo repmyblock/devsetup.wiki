@@ -16,7 +16,7 @@ https://www-njlib.nj.gov/NJ_OPRA/department.jsp<BR>
 * Select State -> Division of Elections
 
 ## New York
-https://www.elections.ny.gov/FoilRequests.html
+https://electionsny.govqa.us/WEBAPP/_rs/(S(gflebi3j4p54cpjqs3jvevlp))/SupportHome.aspx?sSessionID=
 * Free
 
 ## Ohio
