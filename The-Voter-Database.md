@@ -19,6 +19,10 @@ https://www-njlib.nj.gov/NJ_OPRA/department.jsp<BR>
 https://electionsny.govqa.us/WEBAPP/_rs/(S(gflebi3j4p54cpjqs3jvevlp))/SupportHome.aspx?sSessionID=
 * Free
 
+## North Carolina
+https://dl.ncsbe.gov/?prefix=data/
+* Free
+
 ## Ohio
 https://www6.ohiosos.gov/ords/f?p=111:1
 * Free
