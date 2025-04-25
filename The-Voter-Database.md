@@ -9,6 +9,9 @@ https://www.sos.arkansas.gov/elections/research
 https://www.sos.ca.gov/elections/voter-registration/voter-registration-information-file-request
 * $ 100
 
+## Florida
+https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-extract-request
+
 ## New Jersey
 https://www.elec.nj.gov/<BR>
 https://www.nj.gov/state/elections/vote.shtml<BR>
