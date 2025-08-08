@@ -10,7 +10,7 @@ https://www.sos.ca.gov/elections/voter-registration/voter-registration-informati
 * $ 100
 
 ## Florida
-https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-extract-request
+https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-extract-request<BR>
 https://dos.elections.myflorida.com/candidates
 
 ## New Jersey
