@@ -11,6 +11,7 @@ https://www.sos.ca.gov/elections/voter-registration/voter-registration-informati
 
 ## Florida
 https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-extract-request
+https://dos.elections.myflorida.com/candidates
 
 ## New Jersey
 https://www.elec.nj.gov/<BR>
