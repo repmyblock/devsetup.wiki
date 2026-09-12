@@ -1,1 +1,0 @@
-This page got moved to the Utilities directory: https://github.com/repmyblock/utilities/wiki/The-voter-raw-data
